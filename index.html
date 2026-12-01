@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Valhalla Media</title>
 <meta name="description" content="Valhalla Media builds consumer brands people trust and grows them for the long term.">
+<link rel="canonical" href="https://valhalla.media/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1f5c3f">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://valhalla.media/">
+<meta property="og:title" content="Valhalla Media">
+<meta property="og:description" content="We build brands people trust.">
+<meta property="og:image" content="https://valhalla.media/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -43,7 +55,7 @@
   @keyframes rise { to { opacity:1; transform:none; } }
 
   section.block { padding:120px 0; }
-  .mission p.big { font-family:"Inter Tight", Inter, sans-serif; font-weight:500; font-size:clamp(26px, 3.2vw, 40px); line-height:1.25; letter-spacing:-.02em; max-width:24ch; }
+  .mission p.big { font-family:"Inter Tight", Inter, sans-serif; font-weight:500; font-size:clamp(28px, 3.6vw, 52px); line-height:1.2; letter-spacing:-.025em; max-width:30ch; }
   .mission p.big span { color:var(--muted); }
 
   .cols { display:grid; grid-template-columns:repeat(3,1fr); gap:48px; margin-top:96px; padding-top:48px; border-top:1px solid var(--line); }
@@ -56,17 +68,20 @@
   .contact a.pill { display:inline-block; background:var(--on); color:var(--brand); text-decoration:none; padding:16px 26px; border-radius:999px; font-size:16px; font-weight:500; }
   footer { padding:28px 24px 44px; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
 
+  a:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+  .contact { scroll-margin-top:96px; }
+  @media (min-width:1600px){ .wrap { max-width:1280px; } .hero p { font-size:22px; max-width:540px; } }
   @media (prefers-reduced-motion:reduce){ .rise{animation:none;opacity:1;transform:none;} .orbs span{animation:none;} }
   @media (max-width:820px){ .cols{grid-template-columns:1fr; gap:36px; margin-top:64px;} .contact{padding:56px 28px; border-radius:22px;} section.block{padding:88px 0;} }
 </style>
 </head>
 <body>
   <nav id="nav" aria-label="Main">
-    <a class="logo tight" href="/">valhalla</a>
+    <a class="logo tight" href="#top" aria-label="Valhalla Media, back to top">valhalla</a>
     <a class="cta" href="#contact">Get in touch</a>
   </nav>
 
-  <header class="hero">
+  <header class="hero" id="top">
     <div class="orbs" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
     <h1 class="tight rise">We build brands people trust.</h1>
     <p class="rise d2">Valhalla Media creates consumer brands and grows them for the long term.</p>
